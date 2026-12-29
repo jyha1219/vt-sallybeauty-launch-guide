@@ -699,7 +699,7 @@ main section{padding-top:0!important;padding-bottom:0!important}
 .hk1x .big{flex:1;min-height:110px;font-size:26px}
 .shots.solo{grid-template-columns:1fr}
 @media (min-width:640px){.tri3x,.opts{grid-template-columns:repeat(3,1fr)}.prod{grid-template-columns:1.1fr 1fr;gap:26px}.end{grid-template-columns:1fr 1fr}}
-@media (min-width:900px){.solo img{aspect-ratio:6/5}.flow{grid-template-columns:repeat(12,1fr)}.w5,.w7{grid-column:span 6}.main{grid-column:1/-1}}
+@media (min-width:900px){.solo img{aspect-ratio:6/5}.flow{grid-template-columns:repeat(12,1fr)}.w7{grid-column:span 4}.w5{grid-column:span 8}.w7 .solo img{aspect-ratio:300/305}.main{grid-column:1/-1}}
 .solo img{object-position:50% 10%}.pick1x{margin-top:14px;padding:18px 16px;border-radius:16px;background:var(--mint-s);text-align:center}
 .pick1x strong{display:block;font-size:clamp(46px,9vw,84px);line-height:1;font-weight:900;letter-spacing:-.03em;color:var(--mint-d)}
 .pick1x span{display:block;margin-top:8px;font-size:16px;font-weight:700;color:var(--ink2)}
@@ -707,6 +707,9 @@ main section{padding-top:0!important;padding-bottom:0!important}
 .opt h4{font-size:20px!important}
 .opts{position:relative}
 .or{justify-self:center;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:#111317;color:#fff;font-size:16px;font-weight:900;box-shadow:0 0 0 5px #fff}
+.shots.one{grid-template-columns:1fr}.shots.one img{aspect-ratio:4/3;object-position:50% 35%}.shots.one img[src*="color"]{object-position:50% 100%}
+.fin>div{display:flex;flex-direction:column;min-width:0}.fin .on{font-size:13px;letter-spacing:.02em;padding:7px 12px}
+@media (max-width:559px){.fin .on{font-size:11.5px;padding:6px 9px;white-space:nowrap}}
 .opt .shots{margin-top:2px}.opt p.ex{margin:12px 0 0}
 .refc{display:grid;gap:20px;margin-top:12px;align-items:center}
 .vid{width:min(270px,100%);aspect-ratio:9/16;margin:0 auto;border-radius:18px;overflow:hidden;background:#111317}
@@ -751,16 +754,16 @@ main section{padding-top:0!important;padding-bottom:0!important}
   <li class="card main"><div class="fh"><i>2</i><h3>Hair tutorial</h3><em>Main part</em></div>
    <div class="pick1x"><strong>PICK ONE</strong><span>Choose Option 1 or Option 2 for your video.</span></div>
    <div class="opts">
-    <div class="opt pic"><span class="on">OPTION 1</span><h4>🎨 Color day</h4><p>Color your hair at home with your mask on.</p><div class="shots"><figure><img src="../img/hair/color.jpg" alt="Brushing on hair color with the hydrogel mask on"><figcaption class="cap">Doing my own color today</figcaption></figure><figure><img src="../img/hair/colordone.jpg" alt="Freshly colored, glossy long hair"><figcaption class="cap">Fresh color, done 🖤</figcaption></figure></div><p class="ex"><b>Show:</b> section, apply, then your finished color.</p></div>
+    <div class="opt pic"><span class="on">OPTION 1</span><h4>🎨 Color day</h4><p>Color your hair at home with your mask on.</p><div class="shots one"><figure><img src="../img/hair/color.jpg" alt="Brushing on hair color with the hydrogel mask on"><figcaption class="cap">Doing my own color today</figcaption></figure></div><p class="ex"><b>Show:</b> section your hair and brush the color on.</p></div>
     <div class="or" aria-hidden="true">OR</div>
-    <div class="opt pic"><span class="on">OPTION 2</span><h4>🌙 Me at 8PM vs Me at 8AM ☀️</h4><p>Get ready with me + frizz fix, in one video.</p><div class="shots"><figure><img src="../img/hair/pm.jpg" alt="Mask on with hair up in rollers at night"><figcaption class="cap">me at 8PM vs…</figcaption></figure><figure><img src="../img/hair/am.jpg" alt="Finished bouncy hair in the morning"><figcaption class="cap">me at 8AM</figcaption></figure></div><p class="ex"><b>8PM:</b> mask on, put your frizzy hair up (rollers, heatless curls, braids).<br><b>8AM:</b> take it down and style it smooth.</p></div>
+    <div class="opt pic"><span class="on">OPTION 2</span><h4>🌙 Me at 8PM vs Me at 8AM ☀️</h4><p>Get ready with me + frizz fix, in one video.</p><div class="shots one"><figure><img src="../img/hair/pm.jpg" alt="Mask on with hair up in rollers at night"><figcaption class="cap">me at 8PM vs…</figcaption></figure></div><p class="ex"><b>Show:</b> put your frizzy hair up (rollers, heatless curls, braids).</p></div>
    </div>
    <p>Keep your <b>mask on the whole time</b> and talk only about your hair.</p></li>
   <li class="card w7"><div class="fh"><i>3</i><h3>The mask turned clear</h3></div>
    <div class="shots solo"><figure><img src="../img/hair/clear8am.jpg" alt="Hydrogel mask turned clear, hair still up in rollers"><figcaption class="cap">Wait, my mask turned&nbsp;clear&nbsp;👀</figcaption></figure></div>
    <p>As your hair is almost done, show the <b>transparent mask</b> and peel it off. Film this once yours has really turned clear.</p></li>
-  <li class="card w5"><div class="fh"><i>4</i><h3>Final look</h3></div>
-   <div class="shots solo"><figure><img src="../img/hair/final.jpg" alt="Finished bouncy hair with glassy, glowing skin"><figcaption class="cap">Self-care day: done ✨</figcaption></figure></div>
+  <li class="card w5"><div class="fh"><i>4</i><h3>Final look</h3><em>Match the option you picked</em></div>
+   <div class="shots fin"><div><span class="on">OPTION 1 · Color day</span><figure><img src="../img/hair/colordone.jpg" alt="Freshly colored, glossy long hair"><figcaption class="cap">Fresh color, done 🖤</figcaption></figure></div><div><span class="on">OPTION 2 · 8AM</span><figure><img src="../img/hair/am.jpg" alt="Finished bouncy hair in the morning"><figcaption class="cap">me at 8AM</figcaption></figure></div></div>
    <p>End on your <b>finished hair + glassy skin</b> in the same shot.</p></li>
  </ol>
  <div class="card refc" id="reference"><button class="vid" id="refPlay" type="button" aria-label="Play reference video"><img src="../img/hair/refcover.jpg" alt="Creator pressing on a hydrogel mask with her hair up in rollers"><span class="pl" aria-hidden="true">▶</span></button>
