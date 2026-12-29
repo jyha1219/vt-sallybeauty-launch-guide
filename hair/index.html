@@ -660,8 +660,9 @@ body::before{background:linear-gradient(90deg,var(--m-pink) 0 20%,var(--m-lgreen
 .tri3x b{display:block;font-size:11.5px;letter-spacing:.12em;color:var(--mint-d)}
 .tri3x p{margin-top:6px;font-size:18px;line-height:1.3;font-weight:800;letter-spacing:-.01em;color:var(--ink)}
 .prod{display:grid;gap:16px;align-items:center;margin-top:12px}
-.packs{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
-.packs img{width:100%;border-radius:8px}
+.packs{display:grid;gap:12px}.pk1x{display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:center}
+.packs img{width:100%;border-radius:8px}.pk1x b{display:block;font-size:15.5px;line-height:1.3;font-weight:800}.pk1x span{display:block;margin-top:3px;font-size:14px;line-height:1.4;color:var(--ink2)}
+@media (min-width:640px){.packs{grid-template-columns:repeat(5,1fr);gap:16px}.pk1x{display:block}.pk1x img{display:block;max-width:132px;margin:0 auto 10px}.pk1x>div{text-align:center}}
 .rs1x{grid-column:1/-1;border-top:1px solid #e3e9e7;padding-top:16px}
 .rs1x h3{font-size:19px;line-height:1.25;font-weight:850}
 .rs1x ul{margin:10px 0 0;padding-left:20px;list-style:disc;display:grid;gap:4px}
@@ -702,7 +703,7 @@ main section{padding-top:0!important;padding-bottom:0!important}
 .hk1x{display:flex;flex-direction:column}
 .hk1x .big{flex:1;min-height:110px;font-size:26px}
 .shots.solo{grid-template-columns:1fr}
-@media (min-width:640px){.tri3x,.opts{grid-template-columns:repeat(3,1fr)}.prod{grid-template-columns:1.1fr 1fr;gap:26px}.end{grid-template-columns:1fr 1fr}}
+@media (min-width:640px){.tri3x,.opts{grid-template-columns:repeat(3,1fr)}.end{grid-template-columns:1fr 1fr}}
 @media (min-width:900px){.solo img{aspect-ratio:6/5}.flow{grid-template-columns:repeat(12,1fr)}.w7{grid-column:span 4}.w5{grid-column:span 8}.w7 .solo img{aspect-ratio:300/305}.main{grid-column:1/-1}}
 .solo img{object-position:50% 10%}.pick1x{margin-top:12px;padding:12px 16px;border-radius:14px;background:var(--mint-s);text-align:center}
 .pick1x strong{display:block;font-size:clamp(30px,4.4vw,40px);line-height:1;font-weight:900;letter-spacing:-.03em;color:var(--mint-d)}
@@ -744,8 +745,8 @@ main section{padding-top:0!important;padding-bottom:0!important}
   <div class="card"><b>KEY MESSAGE</b><p>Do your hair while your mask does the rest.</p></div>
   <div class="card"><b>STORYLINE</b><p>Reedle Shot + mask → hair tutorial → clear mask → finished hair + glassy skin</p></div>
  </div>
- <div class="card prod"><div class="packs"><img src="../img/mask/m_collagen.jpg" alt="VT Collagen Reedle Shot 2-Step Hydrogel Mask"><img src="../img/mask/m_retia.jpg" alt="VT Reti-A Reedle Shot 2-Step Hydrogel Mask"><img src="../img/mask/m_hydrop.jpg" alt="VT Hydrop Reedle Shot 2-Step Hydrogel Mask"><img src="../img/mask/m_vita.jpg" alt="VT Vita-Light Reedle Shot 2-Step Hydrogel Mask"><img src="../img/mask/m_procica.jpg" alt="VT Pro Cica Reedle Shot 2-Step Hydrogel Mask"></div>
-  <div><h2>VT Reedle Shot 2-Step Hydrogel Mask</h2><p>Step 1 Reedle Shot + Step 2 hydrogel mask, in one pouch.<br><b>Just use one.</b> No need to show all 5 or explain them.</p></div>
+ <div class="card prod">  <div><h2>VT Reedle Shot 2-Step Hydrogel Mask</h2><p>Step 1 Reedle Shot + Step 2 hydrogel mask, in one pouch.<br><b>Just use one.</b> No need to show all 5 or explain them.</p></div>
+  <div class="packs"><div class="pk1x"><img src="../img/mask/m_collagen.jpg" alt="VT Collagen Reedle Shot 2-Step Hydrogel Mask"><div><b style="color:#a8506b">Cares for firmness</b><span>Skin looks firmer and feels bouncier.</span></div></div><div class="pk1x"><img src="../img/mask/m_retia.jpg" alt="VT Reti-A Reedle Shot 2-Step Hydrogel Mask"><div><b style="color:#4a7d56">Cares for pores</b><span>Pores look tighter and skin feels smoother.</span></div></div><div class="pk1x"><img src="../img/mask/m_hydrop.jpg" alt="VT Hydrop Reedle Shot 2-Step Hydrogel Mask"><div><b style="color:#2f6f9f">Cares for deep hydration</b><span>Skin feels plump, soft and deeply hydrated.</span></div></div><div class="pk1x"><img src="../img/mask/m_vita.jpg" alt="VT Vita-Light Reedle Shot 2-Step Hydrogel Mask"><div><b style="color:#8a6414">Cares for brightness</b><span>Dull skin looks brighter and more even.</span></div></div><div class="pk1x"><img src="../img/mask/m_procica.jpg" alt="VT Pro Cica Reedle Shot 2-Step Hydrogel Mask"><div><b style="color:#17683f">Cares for soothing</b><span>Calms stressed, irritated skin.</span></div></div></div>
   <div class="rs1x"><h3>Reedle Shot 100</h3><p>Step-zero booster with CICA REEDLE® — the microneedling serum. Beginner strength.</p>
    <ul><li>Daily Exfoliation</li><li>Pore Tightening</li><li>Refines Skin Texture</li><li>Boosts Absorption</li></ul></div></div>
 </div></section>
