@@ -490,7 +490,20 @@ section{padding:56px 0}
 .ostext{margin-top:8px;font-size:13.5px;color:var(--ink);line-height:1.6}.ostext b{color:var(--cd)}
 .back{display:inline-flex;gap:6px;align-items:center;margin:8px 0 18px;font-weight:750;font-size:14px;color:var(--ink2);text-decoration:none}
 
-body{background:var(--bg);color:var(--ink)}</style><style>
+body{background:var(--bg);color:var(--ink)}
+/* featured: one card, 5 masks + Reedle Shot 100 */
+.fmx{background:#fff;border-radius:24px;padding:22px 18px;margin-top:16px;box-shadow:0 14px 40px rgba(17,19,23,.07)}
+.fmx h3{font-size:20px;line-height:1.25;font-weight:850;margin:0}.fmx .d{margin:6px 0 0;font-size:15px;line-height:1.5;color:var(--ink2)}
+.fmg{display:grid;gap:18px;margin-top:18px}.fm1x{display:grid;grid-template-columns:84px 1fr;gap:14px;align-items:center}
+.fm1x img{display:block;width:100%;height:auto;border-radius:8px}
+.fm1x .lb{display:block;font-size:10.5px;font-weight:800;letter-spacing:.06em}.fm1x .lb i{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--sw);margin-right:5px}
+.fm1x h4{margin:3px 0 0;font-size:14px;line-height:1.35;font-weight:700}.fm1x b{display:block;margin-top:7px;font-size:15.5px;line-height:1.3;font-weight:800}
+.fm1x p{margin:3px 0 0;font-size:14px;line-height:1.4;color:var(--ink2)}
+.fmr{display:grid;gap:16px;margin-top:20px;padding-top:18px;border-top:1px solid #e3e9e7}
+.fmr ul{margin:10px 0 0;padding-left:20px;list-style:disc;display:grid;gap:4px}.fmr li{font-size:15px;line-height:1.5;font-weight:650}
+.fmr .nw{background:#f3f8f7;border-radius:16px;padding:16px 18px}.nw b{display:block;font-size:17px;line-height:1.3;font-weight:850}.nw p{margin:6px 0 0;font-size:15px;line-height:1.5;color:var(--ink2)}
+@media (min-width:760px){.fmx{padding:26px 24px}.fmg{grid-template-columns:repeat(5,1fr);gap:16px}.fm1x{display:block;text-align:center}.fm1x img{max-width:132px;margin:0 auto 12px}.fmr{grid-template-columns:1.2fr 1fr;gap:28px;align-items:center}}
+</style><style>
 .ph{display:grid;place-items:center;text-align:center;background:repeating-linear-gradient(135deg,var(--blue-ss) 0 14px,#fff 14px 28px);color:var(--ink3);font-size:13px;font-weight:700;letter-spacing:.04em;border-radius:16px;box-shadow:inset 0 0 0 1.5px var(--line)}
 .hero-shot .ph{aspect-ratio:4/5;border-radius:24px;width:min(420px,100%);margin:0 auto}
 .hero-shot:has(.ph){overflow:visible;box-shadow:none}
@@ -682,42 +695,18 @@ body::before{background:linear-gradient(90deg,var(--m-pink) 0 20%,var(--m-lgreen
 
  <section id="product" style="padding-top:28px"><div class="wrap">
   <h2 class="sh rv">FEATURED PRODUCTS</h2>
-  <div class="fp five">
-   <div class="fpc c-pink rv"><img src="../img/mask/m_collagen.jpg" alt="VT Collagen Reedle Shot 100 2-Step Hydrogel Mask">
-    <div><span class="st"><span class="sw"></span>PINK · FIRMING</span><h3>Collagen Reedle Shot 100 2-Step Hydrogel Mask</h3><p class="sub2">Step 1 Reedle Shot + Step 2 hydrogel mask</p>
-     <ul class="kp">
-      <li><b>New to Reedle Shot? Start here.</b>Your first Reedle Shot, for daily night care.</li>
-      <li class="em2"><b>Cares for firmness</b>Skin looks firmer and feels bouncier.</li>
-      <li><b>Step 1 for every routine</b>Helps the serum and moisturizer you apply next absorb better.</li>
-     </ul></div></div>
-   <div class="fpc c-lgreen rv"><img src="../img/mask/m_retia.jpg" alt="VT Reti-A Reedle Shot 100 2-Step Hydrogel Mask">
-    <div><span class="st"><span class="sw"></span>LIGHT GREEN · PORES</span><h3>Reti-A Reedle Shot 100 2-Step Hydrogel Mask</h3><p class="sub2">Step 1 Reedle Shot + Step 2 hydrogel mask</p>
-     <ul class="kp">
-      <li><b>New to Reedle Shot? Start here.</b>Your first Reedle Shot, for daily night care.</li>
-      <li class="em2"><b>Cares for pores</b>Pores look tighter and skin feels smoother.</li>
-      <li><b>Step 1 for every routine</b>Helps the serum and moisturizer you apply next absorb better.</li>
-     </ul></div></div>
-   <div class="fpc c-blue rv"><img src="../img/mask/m_hydrop.jpg" alt="VT Hydrop Reedle Shot 100hL 2-Step Hydrogel Mask">
-    <div><span class="st"><span class="sw"></span>BLUE · DEEP HYDRATION</span><h3>Hydrop Reedle Shot 100hL 2-Step Hydrogel Mask</h3><p class="sub2">Step 1 Reedle Shot + Step 2 hydrogel mask</p>
-     <ul class="kp">
-      <li><b>New to Reedle Shot? Start here.</b>Your first Reedle Shot, for daily night care.</li>
-      <li class="em2"><b>Cares for deep hydration</b>Skin feels plump, soft and deeply hydrated.</li>
-      <li><b>Step 1 for every routine</b>Helps the serum and moisturizer you apply next absorb better.</li>
-     </ul></div></div>
-   <div class="fpc c-yellow rv"><img src="../img/mask/m_vita.jpg" alt="VT Vita-Light Reedle Shot 100 2-Step Hydrogel Mask">
-    <div><span class="st"><span class="sw"></span>YELLOW · BRIGHTENING</span><h3>Vita-Light Reedle Shot 100 2-Step Hydrogel Mask</h3><p class="sub2">Step 1 Reedle Shot + Step 2 hydrogel mask</p>
-     <ul class="kp">
-      <li><b>New to Reedle Shot? Start here.</b>Your first Reedle Shot, for daily night care.</li>
-      <li class="em2"><b>Cares for brightness</b>Dull skin looks brighter and more even.</li>
-      <li><b>Step 1 for every routine</b>Helps the serum and moisturizer you apply next absorb better.</li>
-     </ul></div></div>
-   <div class="fpc c-dgreen rv"><img src="../img/mask/m_procica.jpg" alt="VT Pro Cica Reedle Shot 100 2-Step Hydrogel Mask">
-    <div><span class="st"><span class="sw"></span>DARK GREEN · SOOTHING</span><h3>Pro Cica Reedle Shot 100 2-Step Hydrogel Mask</h3><p class="sub2">Step 1 Reedle Shot + Step 2 hydrogel mask</p>
-     <ul class="kp">
-      <li><b>New to Reedle Shot? Start here.</b>Your first Reedle Shot, for daily night care.</li>
-      <li class="em2"><b>Cares for soothing</b>Calms stressed, irritated skin.</li>
-      <li><b>Step 1 for every routine</b>Helps the serum and moisturizer you apply next absorb better.</li>
-     </ul></div></div>
+  <div class="fmx rv">
+   <h3>VT Reedle Shot 2-Step Hydrogel Mask</h3><p class="d">Step 1 Reedle Shot + Step 2 hydrogel mask, in one pouch.</p>
+   <div class="fmg">
+    <div class="fm1x c-pink"><img src="../img/mask/m_collagen.jpg" alt="VT Collagen Reedle Shot 100 2-Step Hydrogel Mask"><div><span class="lb"><i></i>PINK · FIRMING</span><h4>Collagen Reedle Shot 100</h4><b style="color:#a8506b">Cares for firmness</b><p>Skin looks firmer and feels bouncier.</p></div></div>
+    <div class="fm1x c-lgreen"><img src="../img/mask/m_retia.jpg" alt="VT Reti-A Reedle Shot 100 2-Step Hydrogel Mask"><div><span class="lb"><i></i>LIGHT GREEN · PORES</span><h4>Reti-A Reedle Shot 100</h4><b style="color:#4a7d56">Cares for pores</b><p>Pores look tighter and skin feels smoother.</p></div></div>
+    <div class="fm1x c-blue"><img src="../img/mask/m_hydrop.jpg" alt="VT Hydrop Reedle Shot 100hL 2-Step Hydrogel Mask"><div><span class="lb"><i></i>BLUE · DEEP HYDRATION</span><h4>Hydrop Reedle Shot 100hL</h4><b style="color:#2f6f9f">Cares for deep hydration</b><p>Skin feels plump, soft and deeply hydrated.</p></div></div>
+    <div class="fm1x c-yellow"><img src="../img/mask/m_vita.jpg" alt="VT Vita-Light Reedle Shot 100 2-Step Hydrogel Mask"><div><span class="lb"><i></i>YELLOW · BRIGHTENING</span><h4>Vita-Light Reedle Shot 100</h4><b style="color:#8a6414">Cares for brightness</b><p>Dull skin looks brighter and more even.</p></div></div>
+    <div class="fm1x c-dgreen"><img src="../img/mask/m_procica.jpg" alt="VT Pro Cica Reedle Shot 100 2-Step Hydrogel Mask"><div><span class="lb"><i></i>DARK GREEN · SOOTHING</span><h4>Pro Cica Reedle Shot 100</h4><b style="color:#17683f">Cares for soothing</b><p>Calms stressed, irritated skin.</p></div></div>
+   </div>
+   <div class="fmr"><div><h3>Reedle Shot 100</h3><p class="d">Step-zero booster with CICA REEDLE® — the microneedling serum. Beginner strength.</p>
+     <ul><li>Daily Exfoliation</li><li>Pore Tightening</li><li>Refines Skin Texture</li><li>Boosts Absorption</li></ul></div>
+    <div class="nw"><b>New to Reedle Shot? Start here.</b><p>Your first Reedle Shot, and Step 1 for every routine. It helps the serum and moisturizer you apply next absorb better.</p></div></div>
   </div>
  </div></section>
 
