@@ -700,8 +700,21 @@ main section{padding-top:0!important;padding-bottom:0!important}
 .shots.solo{grid-template-columns:1fr}
 @media (min-width:640px){.tri3x,.opts{grid-template-columns:repeat(3,1fr)}.prod{grid-template-columns:1.1fr 1fr;gap:26px}.end{grid-template-columns:1fr 1fr}}
 @media (min-width:900px){.solo img{aspect-ratio:387/220;object-position:50% 60%}.flow{grid-template-columns:repeat(12,1fr)}.w5{grid-column:span 5}.w7{grid-column:span 7}.main{grid-column:1/-1}}
-.opt .shots{margin-top:auto}.opt .shots .cap{margin-top:6px}
-@media (min-width:640px){.opts{grid-template-columns:1.7fr 1fr}.opt.pic{grid-row:span 2}}
+.opt .shots{margin-top:2px}.opt p.ex{margin:12px 0 0}
+.side p:first-child{margin-top:12px}
+.refc{display:grid;gap:20px;margin-top:12px;align-items:center}
+.vid{width:min(270px,100%);aspect-ratio:9/16;margin:0 auto;border-radius:18px;overflow:hidden;background:#111317}
+.vid{position:relative;display:block;padding:0;border:0;cursor:pointer}.vid img{width:100%;height:100%;object-fit:cover}.vid .pl{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;display:grid;place-items:center;padding-left:4px;background:rgba(17,19,23,.72);color:#fff;font-size:24px}
+.vid iframe{display:block;width:100%;height:100%;border:0}
+.refc h2{font-size:12px;letter-spacing:.12em;font-weight:800;color:var(--mint-d)}
+.refc h3{margin-top:6px;font-size:24px;line-height:1.2;font-weight:850}
+.refc ul{list-style:none;display:grid;gap:8px;margin-top:14px;font-size:15.5px}
+.refc li b{display:inline-block;min-width:52px;margin-right:10px;padding:3px 8px;border-radius:8px;background:#111317;color:#fff;font-size:13px;text-align:center}
+.refc p{margin-top:14px;font-size:15px;line-height:1.5;color:var(--ink2)}
+.refc a{display:inline-block;margin-top:16px;padding:11px 18px;border-radius:999px;background:var(--blue-d);color:#fff;font-size:14px;font-weight:800}
+@media (min-width:640px){.refc{grid-template-columns:300px 1fr;gap:30px}}
+@media (min-width:900px){.wide{grid-column:1/-1;display:grid;grid-template-columns:1.5fr 1fr;column-gap:26px}.wide .fh{grid-column:1/-1}.side{align-self:center}.side p{font-size:17px}}.opt .shots .cap{margin-top:6px}
+@media (min-width:640px){.opts{grid-template-columns:1fr 1fr}}
 </style></head><body>
 <div class="amb" aria-hidden="true"></div>
 <nav class="nav" aria-label="Guide"><a class="brand" href="#home">VT COSMETICS <span>· SALLY BEAUTY MASK &amp; HAIR GUIDE</span></a><span class="conf">CONFIDENTIAL</span></nav>
@@ -716,7 +729,7 @@ main section{padding-top:0!important;padding-bottom:0!important}
  <div class="tri3x">
   <div class="card"><b>THEME</b><p>Self-care day: hair edition</p></div>
   <div class="card"><b>KEY MESSAGE</b><p>Do your hair while your mask does the rest.</p></div>
-  <div class="card"><b>STORYLINE</b><p>Mask on → hair tutorial → clear mask → glowing skin + finished hair</p></div>
+  <div class="card"><b>STORYLINE</b><p>Reedle Shot + mask → hair tutorial → clear mask → finished hair + glassy skin</p></div>
  </div>
  <div class="card prod"><div class="packs"><img src="../img/mask/m_collagen.jpg" alt="VT Collagen Reedle Shot 2-Step Hydrogel Mask"><img src="../img/mask/m_retia.jpg" alt="VT Reti-A Reedle Shot 2-Step Hydrogel Mask"><img src="../img/mask/m_hydrop.jpg" alt="VT Hydrop Reedle Shot 2-Step Hydrogel Mask"><img src="../img/mask/m_vita.jpg" alt="VT Vita-Light Reedle Shot 2-Step Hydrogel Mask"><img src="../img/mask/m_procica.jpg" alt="VT Pro Cica Reedle Shot 2-Step Hydrogel Mask"></div>
   <div><h2>VT Reedle Shot 2-Step Hydrogel Mask</h2><p>Step 1 Reedle Shot + Step 2 hydrogel mask, in one pouch.<br><b>Just use one.</b> No need to show all 5 or explain them.</p></div></div>
@@ -726,32 +739,32 @@ main section{padding-top:0!important;padding-bottom:0!important}
  <h2 class="sh">CONTENT FLOW</h2><p class="sh-sub">Review-style video · TikTok / Reels. Use your own style!</p>
  <p class="key"><i>Aa</i><span><b>Black box = on-screen text for that shot.</b></span></p>
  <ol class="flow">
-  <li class="card w5 hk1x"><div class="fh"><i>1</i><h3>Hook</h3></div>
-   <div class="cap big">Today is self-care day 🛁</div>
-   <p>Start with your hair <b>undone</b>. Your hair tools are out, and the mask pouch is <b>just sitting there</b> with them.</p>
-   <p>“Okay, it’s self-care day. Hair and skin, let’s go.”</p></li>
-  <li class="card w7"><div class="fh"><i>2</i><h3>Mask on</h3><em>Super quick · 2–3 sec each</em></div>
-   <div class="shots"><figure><img src="../img/hair/dots.jpg" alt="Dotting Reedle Shot on the cheek"><figcaption class="cap">Skin first</figcaption></figure><figure><img src="../img/hair/mask.jpg" alt="Placing the hydrogel mask on the face"><figcaption class="cap">Mask on, now hair</figcaption></figure></div>
-   <p>Dot on the <b>Reedle Shot</b> attached to the pouch, then lay the mask on. No explaining needed.</p></li>
-  <li class="card main"><div class="fh"><i>3</i><h3>Hair tutorial</h3><em>Main part · pick one</em></div>
+  <li class="card wide"><div class="fh"><i>1</i><h3>Reedle Shot + mask on</h3><em>Super quick · 2–3 sec each</em></div>
+   <div class="shots"><figure><img src="../img/hair/dots.jpg" alt="Dotting Reedle Shot on the cheek"><figcaption class="cap">Today is self-care day 🛁</figcaption></figure><figure><img src="../img/hair/mask.jpg" alt="Placing the hydrogel mask on the face"><figcaption class="cap">Mask on, now hair</figcaption></figure></div>
+   <div class="side"><p><b>Start right here.</b> Dot the Reedle Shot on, then lay the mask on.</p><p><b>No product intro.</b> Skip the part where you hold up the pouch or take the mask out.</p></div></li>
+  <li class="card main"><div class="fh"><i>2</i><h3>Hair tutorial</h3><em>Main part · pick one</em></div>
    <div class="opts">
-    <div class="opt pic"><h4>🎨 Color day</h4><p>Color your hair at home, step by step.</p><div class="shots"><figure><img src="../img/hair/color.jpg" alt="Brushing on hair color with the hydrogel mask on"><figcaption class="cap">Doing my own color today</figcaption></figure><figure><img src="../img/hair/colordone.jpg" alt="Freshly colored, glossy long hair"><figcaption class="cap">Fresh color, done 🖤</figcaption></figure></div></div>
-    <div class="opt"><h4>💨 Get ready with me</h4><p>Blow-dry, curl, straighten or do a cute updo.</p><div class="cap">GRWM: hair first</div></div>
-    <div class="opt"><h4>☁️ Frizz fix</h4><p>Turn puffy, frizzy morning hair smooth and calm.</p><div class="cap">How I calm my morning frizz</div></div>
+    <div class="opt pic"><h4>🎨 Color day</h4><p>Color your hair at home with your mask on.</p><div class="shots"><figure><img src="../img/hair/color.jpg" alt="Brushing on hair color with the hydrogel mask on"><figcaption class="cap">Doing my own color today</figcaption></figure><figure><img src="../img/hair/colordone.jpg" alt="Freshly colored, glossy long hair"><figcaption class="cap">Fresh color, done 🖤</figcaption></figure></div><p class="ex"><b>Show:</b> section, apply, then your finished color.</p></div>
+    <div class="opt pic"><h4>🌙 Me at 8PM vs Me at 8AM ☀️</h4><p>Get ready with me + frizz fix, in one video.</p><div class="shots"><figure><img src="../img/hair/pm.jpg" alt="Mask on with hair up in rollers at night"><figcaption class="cap">me at 8PM vs…</figcaption></figure><figure><img src="../img/hair/am.jpg" alt="Finished bouncy hair in the morning"><figcaption class="cap">me at 8AM</figcaption></figure></div><p class="ex"><b>8PM:</b> mask on, put your frizzy hair up (rollers, heatless curls, braids).<br><b>8AM:</b> take it down and style it smooth.</p></div>
    </div>
    <p>Keep your <b>mask on the whole time</b> and talk only about your hair.</p></li>
-  <li class="card w7"><div class="fh"><i>4</i><h3>The mask turned clear</h3></div>
+  <li class="card w7"><div class="fh"><i>3</i><h3>The mask turned clear</h3></div>
    <div class="shots"><figure><img src="../img/hair/clear.jpg" alt="Close-up of the hydrogel mask turned clear"><figcaption class="cap">Wait, my mask turned&nbsp;clear&nbsp;👀</figcaption></figure><figure><img src="../img/hair/peel.jpg" alt="Peeling off the clear mask"><figcaption class="cap">Peeling it off</figcaption></figure></div>
    <p>As your hair is almost done, show the <b>transparent mask</b> and peel it off. Film this once yours has really turned clear.</p></li>
-  <li class="card w5"><div class="fh"><i>5</i><h3>Final look</h3></div>
+  <li class="card w5"><div class="fh"><i>4</i><h3>Final look</h3></div>
    <div class="shots solo"><figure><img src="../img/hair/glow.jpg" alt="Close-up of glowing skin"><figcaption class="cap">Self-care day: done ✨</figcaption></figure></div>
-   <p>End on your <b>glowing skin + finished hair</b> in the same shot.</p></li>
+   <p>End on your <b>finished hair + glassy skin</b> in the same shot.</p></li>
  </ol>
+ <div class="card refc" id="reference"><button class="vid" id="refPlay" type="button" aria-label="Play reference video"><img src="../img/hair/refcover.jpg" alt="Creator pressing on a hydrogel mask with her hair up in rollers"><span class="pl" aria-hidden="true">▶</span></button>
+  <div><h2>REFERENCE VIDEO</h2><h3>Me at 8PM vs Me at 8AM</h3>
+   <ul><li><b>8PM</b>Hair up in rollers, mask on</li><li><b>8AM</b>Clear mask, hair down, finished look</li></ul>
+   <p><b>Do it our way:</b> start with Reedle Shot + mask, and skip the pouch and makeup parts.</p>
+   <a href="https://www.tiktok.com/@ashley_west/video/7689499265726532878" target="_blank" rel="noopener">@ashley_west · Watch on TikTok ↗</a></div></div>
  <div class="end">
   <div class="capbox"><h2 class="notes-h">PLEASE NOTE</h2><ul class="nlist">
    <li><b>Keep it organic.</b> It’s a hair tutorial. You just happen to have a mask on.</li>
    <li><b>Let the pouch peek in.</b> A few natural glimpses are enough. Don’t hold it up to the camera.</li>
-   <li><b>No before &amp; after needed.</b></li></ul></div>
+   <li><b>No skin before &amp; after needed.</b></li></ul></div>
   <div class="capbox"><div class="caprow"><h4>CAPTION · EXAMPLE</h4><button id="copyAll" type="button"><span class="lbl">Copy</span></button></div><p class="capt">self-care day: hair edition 🛁
 did my hair while my mask did the rest ✨
 
@@ -763,5 +776,11 @@ VT Reedle Shot 2-Step Hydrogel Mask, now at Sally Beauty</p><div class="tags"><s
 document.getElementById('copyAll').addEventListener('click',function(){
   var l=this.querySelector('.lbl'),t=document.querySelector('.capt').innerText.trim()+'\n\n'+[].map.call(document.querySelectorAll('.tag'),function(e){return e.textContent}).join(' ');
   if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){l.textContent='Copied!';setTimeout(function(){l.textContent='Copy'},1600)});
+});
+</script><script>
+document.getElementById('refPlay').addEventListener('click',function(){
+  var d=document.createElement('div');d.className='vid';
+  d.innerHTML='<iframe src="https://www.tiktok.com/player/v1/7689499265726532878?autoplay=1&music_info=0&description=0&rel=0" allow="autoplay; fullscreen; encrypted-media" allowfullscreen title="Reference video by @ashley_west"></iframe>';
+  this.replaceWith(d);
 });
 </script></body></html>
